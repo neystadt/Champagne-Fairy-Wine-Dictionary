@@ -31,3 +31,7 @@ https://champagne-fairy.co.il/mcp/catalog/v1
 | Service website | [Champagne Fairy](https://champagne-fairy.co.il/) |
 
 This repository documents the hosted wine catalog connector. The service runs on Champagne Fairy’s servers.
+
+## License
+
+The public connection guide and example prompts are licensed by Champagne Fairy under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE).
