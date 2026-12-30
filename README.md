@@ -1,4 +1,4 @@
-# Champagne Fairy Wine Dictionary
+# Champagne Fairy MCP
 
 גלו את קטלוג היינות של פיית השמפנייה בעזרת עוזר AI.
 
